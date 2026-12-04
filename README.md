@@ -1,6 +1,6 @@
 ### hi, i'm matt 👋
 
-Robotics researcher and grad student at Lunar Lab at Georgia Tech. I like building complex things as simply as possible.
+Robotics researcher and grad student at Lunar Lab at Georgia Tech. 
 
 **Things I'm working on**
 
